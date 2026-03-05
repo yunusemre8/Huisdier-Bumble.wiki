@@ -1,5 +1,4 @@
-
-## CONCEPTUALISEREN
+# IDEE-ONTWIKKELING
 
 Tijdens het brainstormen kwamen we tot 14 creatieve ideeën.
 
