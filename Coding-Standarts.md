@@ -1,7 +1,9 @@
-## Welcome to the Huisdier-Bumble wiki!
+Welcome to the Huisdier-Bumble wiki!
 
-# ## **Coding Standarts: **
-Namen van functies en variabelen.
+# **Coding Standarts: **
+
+Namen van functies en variabelen
+
 Taal: Engels
 
 Format: werkwoordEigenschap isColor, makeAccount, newUser
