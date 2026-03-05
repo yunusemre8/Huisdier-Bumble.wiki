@@ -1,6 +1,6 @@
 Welcome to the Huisdier-Bumble wiki!
 
-# **Coding Standarts: **
+**Coding Standarts: **
 
 Namen van functies en variabelen
 
