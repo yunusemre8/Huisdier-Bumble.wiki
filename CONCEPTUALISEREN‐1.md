@@ -19,7 +19,7 @@ Tijdens het brainstormen kwamen we tot 14 creatieve ideeën.
 
 Uiteindelijk hebben we ervoor gekozen om Huisdier Bumble/ Pet Playdates verder uit te werken, omdat dit concept verschillende functies en ontwerpmogelijkheden biedt.
 
-## GEKOZEN CONCEPT
+## Gekozen Concept
 
 Het concept Pet Playdates richt zich op het verminderen van eenzaamheid bij huisdieren en het stimuleren van sociale interactie. Veel huisdieren, zoals honden en katten, kunnen zich eenzaam voelen wanneer ze weinig contact hebben met andere dieren. Tegelijkertijd is het voor huisdierbaasjes soms lastig om andere baasjes te vinden met wie hun huisdier kan spelen of socialiseren.
 
