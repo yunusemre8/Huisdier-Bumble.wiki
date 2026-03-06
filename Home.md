@@ -13,6 +13,19 @@ Welcome to the Huisdier-Bumble wiki!
 
 # Taakverdeling 
 
+voor eindopdracht:
+
+* Login & Sign up: Vincent
+* Matches: Ceren
+* Filteren: Yunus Emre
+* Chat: Alisa
+* Home
+* Your profile en instellingen 
+> Watchwoord wijziging Ceren  
+> Edit your profile Yunus Emre
+
+Taakverdeling Feedback sessie-1
+
 > Stijlblad: Vincent
 
 > Wireframes: Vincent & Alisa
