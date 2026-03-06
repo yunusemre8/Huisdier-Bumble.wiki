@@ -8,7 +8,9 @@ Welcome to the Huisdier-Bumble wiki!
 
 2.0 CONCEPTUALISEREN (Gekozen Concept)
 
-2.1 CONSEPTUALISEREN (Functies & Features)
+2.1 CONCEPTUALISEREN (Functies & Features)
+2.2 CONCEPTUALISEREN (Look & Feel)
+2.3 Feedbacksessie
 
 
 # Taakverdeling 
