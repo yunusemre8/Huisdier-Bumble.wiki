@@ -32,7 +32,7 @@ Taakverdeling Feedback sessie-1
 
 > Wiki: Ceren
 
-> Database: Yunus Emre
+> Database & CSS basis: Yunus Emre
 
 > Register en profile.ejs: Ceren
 
