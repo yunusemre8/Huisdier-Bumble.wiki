@@ -1,6 +1,6 @@
 Inleiding
 
-Tijdens Project Tech werkte ik samen met mijn groep aan Huisdier Bumble / Pet Playdates. Dit is een app voor huisdierbaasjes om andere baasjes te vinden voor een playdate met hun dier. In deze wiki vertel ik per week wat ik heb gedaan, wat ik lastig vond en wat ik heb geleerd.
+Tijdens Project Tech werkte ik samen met mijn groep aan Pet Playdates. Dit is een app voor huisdierbaasjes om andere baasjes te vinden voor een playdate met hun pet. In deze wiki vertel ik per week wat ik heb gedaan, wat ik lastig vond en wat ik heb geleerd.
 
 Week 4
 
