@@ -122,6 +122,13 @@ _insertOne()_ De gebruiker wordt opgeslagen in de MongoDB database. Daarna maak 
 const { MongoClient, ObjectId } = require("mongodb"); => wordt MongoDB geimporteerd. ObjectID is unieke id van elke gebruiker. 
 async & await => Met await wacht de server tot MongoDB klaar is met de actie, voordat de volgende stap wordt uitgevoerd.
 
+## Login
+## Reset Password
+**messageMiddleware toegevoegd. 
+## Change Password
+**userValidate : Omdat ik userValidate middleware gebruik, hoef de link geen userId te bevatten. 
+
+##Routers
 
 
 
