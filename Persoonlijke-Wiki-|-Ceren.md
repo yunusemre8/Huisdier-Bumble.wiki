@@ -127,6 +127,8 @@ async & await => Met await wacht de server tot MongoDB klaar is met de actie, vo
 **messageMiddleware toegevoegd. 
 ## Change Password
 **userValidate : Omdat ik userValidate middleware gebruik, hoef de link geen userId te bevatten. 
+## Logout
+https://bnieskens.notion.site/Login-logout-met-session-1d40e9dd962080e8bb72c8c1695b5263
 
 ##Routers
 
