@@ -129,20 +129,57 @@ async & await => Met await wacht de server tot MongoDB klaar is met de actie, vo
 **userValidate : Omdat ik userValidate middleware gebruik, hoef de link geen userId te bevatten. 
 ## Logout
 https://bnieskens.notion.site/Login-logout-met-session-1d40e9dd962080e8bb72c8c1695b5263
-
 ##Routers
+Routes zorgen ervoor dat aanvragen naar de juiste code worden gestuurd. Voor het beter begrijpen van routes heb ik gebruikgemaakt van de documentatie van Mozilla Developer Network (MDN). 
 
+# Belangrijskte wijzigingen 
+## 1.Routes structureren
+Mijn oorspronkelijke server.js-bestand was ongeveer 500 regels lang. Om de code overzichtelijker en beter onderhoudbaar te maken heb ik de applicatie opgesplitst in verschillende routes:
 
+authRoutes: registreren, inloggen en uitloggen.
+passwordRoutes: wachtwoord vergeten en wachtwoord wijzigen.
+homeRoutes: Home pagina. Hoewel dit voor een klein project niet strikt noodzakelijk is, sluit deze structuur beter aan bij hoe Express-applicaties worden opgebouwd.
 
+<img width="263" height="888" alt="oude-code" src="https://github.com/user-attachments/assets/4aac4e0d-acaa-461a-8a3b-8661efc1c99c" /> => 
+<img width="269" height="777" alt="mijn-gedeelte" src="https://github.com/user-attachments/assets/3767528f-e871-4af4-a30b-f98f1354c2ff" />
 
+## 2.Toegangscontrole
+Ik heb gecontroleerd of een gebruiker is ingelogd voordat changePassword en home pagina's worden weergegeven. Hiervoor gebruik ik middleware die de sessie controleert. 
 
+<img width="468" height="124" alt="image" src="https://github.com/user-attachments/assets/953634c4-ed34-4cc5-bee6-6920b9feb9ba" />
+
+## 3.Databaseverbinding
+Voor het beschikbaar maken van de database in de routes heb ik verschillende oplossingen onderzocht:
+•Een aparte database.js
+•Routes exporteren als functie en de databaseverbinding meegeven vanuit server.js.
+•De databaseverbinding opslaan in server.js en via middleware beschikbaar maken:
+app.use((req, res, next) => {
+req.db = db
+next()
+})
+Hierdoor heb ik beter geleerd hoe middleware gebruikt kan worden om gedeelde functionaliteit beschikbaar te maken binnen meerdere routes.
+Ik heb voor de derde oplossing gekozen omdat deze eenvoudig is en goed aansluit bij de bestaande projectstructuur. 
+
+## 4.Logout-functionaliteit
+Ik heb een logout-functionaliteit toegevoegd (authRoutes, regel 110-118). Bij het uitloggen wordt de sessie vernietigd en wordt de gebruiker teruggestuurd naar de loginpagina. 
+
+## 5.Script.js if conditions
+Eerst ging mijn script ervan uit dat alle HTML-elementen altijd op elke pagina bestaan. Maar omdat dezelfde script.js op meerdere pagina's wordt geladen, waren sommige HTML-elementen niet altijd aanwezig. Hierdoor ontstonden fouten zoals: ‘cannot read properties of null’.
+Daarom heb ik gecontroleerd of elementen bestaan voordat ik deze gebruik. Bijvoorbeeld:
+<img width="544" height="512" alt="if-controles" src="https://github.com/user-attachments/assets/9f4b9377-c449-4ba2-93e2-5f80693c499c" />
+Hierdoor kan dezelfde JavaScript-code veilig op meerdere pagina's worden gebruikt zonder runtime errors.
+
+## 6.Leeftijdscontrole
+De functie voor het berekenen van de leeftijd had ik al eerder gemaakt, maar tijdens de herkansing ben ik beter gaan begrijpen waarom dezelfde controle zowel in de frontend als in de backend nodig is. In script.js controleer ik de leeftijd om direct feedback aan de gebruiker te geven. Hierdoor hoeft de gebruiker niet eerst het volledige formulier te versturen. 
+
+In server.js voer ik dezelfde controle opnieuw uit voordat de gebruiker wordt opgeslagen in MongoDB. Frontend-validatie alleen is namelijk niet voldoende, omdat gebruikers JavaScript kunnen uitschakelen of handmatig requests kunnen versturen. Hierdoor blijft de opgeslagen data betrouwbaar en voldoet de applicatie aan de eis dat gebruikers minimaal 18 jaar oud moeten zijn.
 
 **Bronnen dat ik tijdens project regelmatig heb gebruikt**
-•  Stack Overflow – voor het oplossen van specifieke codeproblemen 
-•  Kennisbank (HvA Project Tech) – voor theorie en opdrachten 
-•  MDN Web Docs – voor uitleg over JavaScript, API’s en webstandaarden 
-•  W3Schools – als snelle referentie, vooral voor de Geolocation API 
-•  Claude / AI tools – ondersteuning bij mergeconflicten en code-inzicht
 
-
+1. Mozilla Developer Network. (z.d.). Express web framework (Node.js/JavaScript): Routes. Geraadpleegd op 20 juni 2026, van https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/routes
+2.B. Nieskens. (z.d.). Login-logout met session. Geraadpleegd op 20 juni 2026, van https://bnieskens.notion.site/Login-logout-met-session-1d40e9dd962080e8bb72c8c1695b5263
+3.Stack Overflow. (z.d.). Stack Overflow. Geraadpleegd op 20 juni 2026, van https://stackoverflow.com
+4.Hogeschool van Amsterdam. (z.d.). Project Tech kennisbank en lesmateriaal
+5.Mozilla Developer Network. (z.d.). MDN Web Docs. Geraadpleegd op 20 juni 2026, van https://developer.mozilla.org
+6.W3Schools. (z.d.). W3Schools Online Web Tutorials. Geraadpleegd op 20 juni 2026, van https://www.w3schools.com
 
