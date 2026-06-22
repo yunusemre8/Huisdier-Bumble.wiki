@@ -49,5 +49,5 @@ Ik heb een veilige /delete-pet/:userId/:petId POST-route gebouwd. Ook heb ik een
 Er was een fout in de database logica. De app zocht naar de stad in de animals collectie, maar steden staan opgeslagen bij de users. Ik heb de backend zo herschreven dat hij eerst de baasjes in die stad zoekt, en daarna pas hun huisdieren ophaalt.
 Er was een andere probleem met de namen van const breeds in meerdere bestanden. Bij één bestand waren ze anders geschreven en daardoor kon de filter functie niet goed werken. Dat heb ik herschreven.
 
-**JavaScript & CSS Opschonen:**
+**JavaScript**
 Ik heb losse bestanden zoals profile.js samengevoegd in één overzichtelijk bestand. Dubbele code voor de filter-chips is opgeruimd met een slimme herbruikbare functie
