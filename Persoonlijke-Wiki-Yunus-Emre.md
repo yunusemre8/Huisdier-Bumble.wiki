@@ -31,3 +31,22 @@ Daarnaast heb ik een resetknop toegevoegd waarmee alle filters in één keer gew
 Ook heb ik de footer gemaakt als partial, zodat deze eenvoudig op alle pagina's kon worden ingesloten via een include. Dit zorgde voor consistentie in het ontwerp zonder dat ik de footer op elke pagina opnieuw hoefde te schrijven.
 
 Tot slot heeft Ceren de laatste merge uitgevoerd om alles samen te brengen in de uiteindelijke branch.
+
+HERKANSING
+
+Voor de herkansing van mijn Project Tech heb ik mijn eigen onderdelen; Filtering en Profile Page klein beetje verbeterd. 
+
+**Betere Structuur:** 
+Ik heb mijn code schoner gemaakt door mijn onderdelen van js code in een andere bestand verplaatst, namelijk profileRoutes. Alle code voor het filteren, profiel bekijken, huisdieren toevoegen en verwijderen staat nu netjes hierin. Zo staat er alleen basisinstellingen in server.js en het blijft overzichtelijker.
+
+**Profiel pagina en meerdere huisdieren:** 
+Eerst kon een gebruiker maar één huisdier hebben in de database. Ik heb de database-queries aangepast met .find().toArray() zodat je nu een hele lijst met huisdieren kunt toevoegen en zien op je profiel.
+
+Als je nu op "Edit Profile" klikt, kom je eerst op een nieuwe overzichtspagina. Hier kies je welk huisdier je wilt aanpassen, net zoals je een profiel kiest op Netflix.
+Ik heb een veilige /delete-pet/:userId/:petId POST-route gebouwd. Ook heb ik een handige pop-up toegevoegd (confirm) in de frontend zodat je niet per ongeluk je huisdier verwijdert.
+
+**Filters:**
+Er zat een fout in de database-logica. De app zocht naar de stad in de animals collectie, maar steden staan opgeslagen bij de users. Ik heb de backend zo herschreven dat hij eerst de baasjes in die stad zoekt, en daarna pas hun huisdieren ophaalt. Nu werkt het filteren op stad perfect!
+
+**JavaScript & CSS Opschonen:**
+Ik heb losse bestanden zoals profile.js samengevoegd in één overzichtelijk bestand. Dubbele code voor de filter-chips is opgeruimd met een slimme herbruikbare functie
